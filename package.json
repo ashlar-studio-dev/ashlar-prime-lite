@@ -1,0 +1,29 @@
+{
+  "name": "ashlar-prime-lite",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Free MIT-licensed Next.js 15 + React 19 + Tailwind CSS v4 Admin Dashboard Starter by Ashlar Studio",
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "lucide-react": "^1.37.0",
+    "next": "^15.5.26",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "tailwind-merge": "^3.6.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}
