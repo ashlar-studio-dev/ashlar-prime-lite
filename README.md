@@ -34,7 +34,7 @@ Open [http://localhost:3000](http://localhost:3000). Zero environment variables 
 
 Need a complete enterprise multi-demo suite (a modern Next.js 15 + Tailwind v4 alternative to Metronic)? Explore the full live preview at **[ashlarprime.ohgotit.com](https://ashlarprime.ohgotit.com)**:
 
-| Feature | Ashlar Prime Lite (Free MIT) | [Ashlar Prime Pro](https://ohgotit.com/product/ashlar-prime) ($129) |
+| Feature | Ashlar Prime Lite (Free MIT) | [Ashlar Prime Pro](https://ohgotit.com/product/ashlar-prime) ($79 launch price) |
 | --- | :---: | :---: |
 | **Layout Architectures** | 1 (Classic Dark Sidebar) | **10 distinct shells** (Dark/Light Sidebar, Compact Rail, Dual Split Rail, Mega Topbar, Floating, Utility Dock, Linear Workspace, Branded Hero, Command-First) |
 | **Dashboards** | 1 (Executive Overview) | **3** (Executive, SaaS Revenue & Cohort Matrix, Web Analytics & Funnel) |
